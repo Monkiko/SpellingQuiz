@@ -1,0 +1,10 @@
+parent
+heard
+night
+list
+drive
+rust
+lean
+blink
+while
+right
